@@ -555,7 +555,7 @@ MonoBehaviour:
   - {fileID: -6961037755470573167}
   - {fileID: -265388241489947121}
   - {fileID: -1023536315596015360}
-  - {fileID: 0}
+  - {fileID: 8785990440619634624}
   - {fileID: 8241836026482306405}
   - {fileID: -3689056291966315889}
   - {fileID: -2993455325289325541}
@@ -1129,11 +1129,11 @@ MonoBehaviour:
   m_Name: PICOSpatialAnchor Android
   m_EditorClassIdentifier: Unity.XR.OpenXR.Features.PICOSupport:Unity.XR.OpenXR.Features.PICOSupport:PICOSpatialAnchor
   m_enabled: 0
-  nameUi: 
-  version: 
-  featureIdInternal: 
-  openxrExtensionStrings: 
-  company: 
+  nameUi: PICO Spatial Anchor
+  version: 1.0.0
+  featureIdInternal: com.pico.openxr.feature.spatialanchor
+  openxrExtensionStrings: XR_PICO_spatial_anchor XR_PICO_spatial_sensing XR_EXT_future
+  company: PICO
   priority: 0
   required: 0
 --- !u!114 &8914652356042753836
