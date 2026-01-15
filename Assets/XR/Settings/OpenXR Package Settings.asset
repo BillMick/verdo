@@ -459,6 +459,26 @@ MonoBehaviour:
   company: Unity
   priority: 0
   required: 0
+--- !u!114 &-2367007431180948273
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a8b7731b990240c0b289e41fb880787b, type: 3}
+  m_Name: PICOSpatialAnchor Android
+  m_EditorClassIdentifier: 
+  m_enabled: 0
+  nameUi: PICO Spatial Anchor
+  version: 1.0.0
+  featureIdInternal: com.pico.openxr.feature.spatialanchor
+  openxrExtensionStrings: XR_PICO_spatial_anchor XR_PICO_spatial_sensing XR_EXT_future
+  company: PICO
+  priority: 0
+  required: 0
 --- !u!114 &-2067430351940463365
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -834,7 +854,7 @@ MonoBehaviour:
   - {fileID: 4407213440788810916}
   - {fileID: -4807231081756546202}
   - {fileID: -567460122030747828}
-  - {fileID: 8956558371703675593}
+  - {fileID: -2367007431180948273}
   - {fileID: 589511936689942795}
   - {fileID: -5319232453170360902}
   - {fileID: -2450973290911973920}
