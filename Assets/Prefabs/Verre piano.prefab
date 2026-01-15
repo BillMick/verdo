@@ -60,6 +60,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Verre piano
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 40d7a0e507da8864484d83405f2e38c5, type: 3}
+      propertyPath: m_TagString
+      value: Glass
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
