@@ -8,9 +8,12 @@ EditorBuildSettings:
   - enabled: 0
     path: Assets/Scenes/SampleScene.unity
     guid: 9fc0d4010bbf28b4594072e72b8655ab
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/VerdoScene.unity
     guid: 319dafa5c80f29f428dc1e0d03f04177
+  - enabled: 1
+    path: Assets/Scenes/FinalScene.unity
+    guid: 214f0a3cae1dea2abb53bdebb0056251
   m_configObjects:
     com.unity.input.settings: {fileID: 11400000, guid: 89534f5612544856aa06f62040a7d9c9, type: 2}
     com.unity.xr.management.loader_settings: {fileID: 11400000, guid: f2cf5d7bca67a85be9fe669d9b4ec925, type: 2}

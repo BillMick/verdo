@@ -12,8 +12,8 @@ PlayerSettings:
   targetDevice: 2
   useOnDemandResources: 0
   accelerometerFrequency: 60
-  companyName: TP2_Demo_Binome_Bill_Youssef
-  productName: TP2_Demo_Binome_Bill_Youssef
+  companyName: Verdo
+  productName: Verdo
   defaultCursor: {fileID: 0}
   cursorHotspot: {x: 0, y: 0}
   m_SplashScreenBackgroundColor: {r: 0.13725491, g: 0.12156863, b: 0.1254902, a: 1}
@@ -142,6 +142,9 @@ PlayerSettings:
   bundleVersion: 0.1
   preloadedAssets:
   - {fileID: 0}
+  - {fileID: 11400000, guid: 89534f5612544856aa06f62040a7d9c9, type: 2}
+  - {fileID: -8973033491412238812, guid: f2cf5d7bca67a85be9fe669d9b4ec925, type: 2}
+  - {fileID: 4176049977194580684, guid: 570516f43d923a64f9edb3c6fc8e77a1, type: 2}
   metroInputSource: 0
   wsaTransparentSwapchain: 0
   m_HolographicPauseOnTrackingLoss: 1
