@@ -17,7 +17,7 @@ public class GlassDeformerV1 : MonoBehaviour
     [Range(0.1f, 3.0f)] public float middleScale = 1f;
     [Range(0.1f, 3.0f)] public float topScale = 1f;
 
-    // Pour l'optimisation
+
     private float lastBot, lastMid, lastTop, lastLimitB, lastLimitT;
 
     void Start()
@@ -27,7 +27,7 @@ public class GlassDeformerV1 : MonoBehaviour
 
         baseMesh = mf.sharedMesh;
         workingMesh = Instantiate(baseMesh);
-        workingMesh.MarkDynamic(); // Optimise pour les changements fréquents
+        workingMesh.MarkDynamic();
         mf.mesh = workingMesh;
 
         originalVertices = baseMesh.vertices;
@@ -38,7 +38,6 @@ public class GlassDeformerV1 : MonoBehaviour
 
     void Update()
     {
-        // On ne recalcule QUE si une valeur a bougé
         if (HasChanged())
         {
             DeformMesh();
@@ -89,6 +88,5 @@ public class GlassDeformerV1 : MonoBehaviour
 
         workingMesh.vertices = modifiedVertices;
         workingMesh.RecalculateNormals();
-        // Optionnel : workingMesh.RecalculateBounds(); 
     }
 }

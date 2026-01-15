@@ -4,7 +4,7 @@ using UnityEngine.InputSystem;
 
 public class DirectMeshDeformer : MonoBehaviour
 {
-    public GlassDeformer deformer; // Ton script de mesh
+    public GlassDeformerV1 deformer; // Ton script de mesh
     
     [Header("Input Actions")]
     public InputActionProperty leftGripAction;
