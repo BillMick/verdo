@@ -15,6 +15,8 @@ public class Glass : MonoBehaviour
     public AudioClip solNote;
     public AudioClip laNote;
     public AudioClip siNote;
+    
+    public GameObject[] liquidVisuals;
 
     private AudioSource audioSource;
 
@@ -23,6 +25,44 @@ public class Glass : MonoBehaviour
         audioSource = GetComponent<AudioSource>();
         if (audioSource == null)
             audioSource = gameObject.AddComponent<AudioSource>();
+        UpdateLiquidVisual();
+    }
+    
+    void OnValidate()
+    {
+        UpdateLiquidVisual();
+    }
+    
+    public void SetLiquidLevel(float newLevel)
+    {
+        liquidLevel = Mathf.Clamp(newLevel, 0f, 0.7f);
+        UpdateLiquidVisual();
+    }
+
+    public void AddLevel()
+    {
+	SetLiquidLevel(liquidLevel + 0.1f);
+    }
+
+    public void RemoveLevel()
+    {
+	SetLiquidLevel(liquidLevel - 0.1f);
+    }
+
+
+    public void UpdateLiquidVisual()
+    {
+        if (liquidVisuals == null || liquidVisuals.Length != 7)
+            return;
+
+        foreach (var obj in liquidVisuals)
+            obj.SetActive(false);
+
+        if (liquidLevel < 0.1f)
+            return;
+
+        int index = Mathf.Clamp(Mathf.FloorToInt(liquidLevel / 0.1f) - 1, 0, 6);
+        liquidVisuals[index].SetActive(true);
     }
 
     public void PlayGlassSound()
@@ -33,6 +73,12 @@ public class Glass : MonoBehaviour
             audioSource.PlayOneShot(clipToPlay);
         }
     }
+    
+    //void Update()
+    //{
+    //    UpdateLiquidVisual();
+    //}
+
 
     private AudioClip GetClipForLevel()
     {
