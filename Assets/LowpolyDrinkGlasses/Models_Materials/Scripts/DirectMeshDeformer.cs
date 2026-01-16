@@ -16,12 +16,13 @@ public class DirectMeshDeformer : MonoBehaviour
 
     [Header("Settings")]
     public float sensitivity = 3.0f;
-    public float interactionRadius = 0.2f;
+    public float interactionRadius = 0.5f;
 
     void Update()
     {
         CheckHand(leftHand, leftGripAction);
         CheckHand(rightHand, rightGripAction);
+        
     }
 
     void CheckHand(Transform hand, InputActionProperty gripAction)
@@ -41,10 +42,15 @@ public class DirectMeshDeformer : MonoBehaviour
             float minY = deformer.GetComponent<MeshFilter>().mesh.bounds.min.y;
             float maxY = deformer.GetComponent<MeshFilter>().mesh.bounds.max.y;
             float normalizedY = (localHandPos.y - minY) / (maxY - minY);
+            Debug.Log("debugging1");
+	    Debug.Log(distanceToCenter);
 
             // 5. Appliquer la déformation si on est à portée
-            if (Mathf.Abs(localHandPos.x) < interactionRadius && Mathf.Abs(localHandPos.z) < interactionRadius)
+            // if (Mathf.Abs(localHandPos.x) < interactionRadius && Mathf.Abs(localHandPos.z) < interactionRadius)
+            if (distanceToCenter > 0.05f && interactionRadius > distanceToCenter)
             {
+            	Debug.Log("debugging");
+            	Debug.Log(distanceToCenter);
                 ApplyScale(normalizedY, distanceToCenter * sensitivity);
             }
         }

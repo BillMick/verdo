@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 9222066874069847094}
   - component: {fileID: 7663868907146001600}
   - component: {fileID: 2495236262712721783}
+  - component: {fileID: 8568657497792552385}
   m_Layer: 5
   m_Name: Canvas
   m_TagString: Untagged
@@ -103,6 +104,25 @@ MonoBehaviour:
   m_BlockingMask:
     serializedVersion: 2
     m_Bits: 4294967295
+--- !u!114 &8568657497792552385
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 295266484759485499}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7951c64acb0fa62458bf30a60089fe2d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_IgnoreReversedGraphics: 0
+  m_CheckFor2DOcclusion: 0
+  m_CheckFor3DOcclusion: 0
+  m_BlockingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RaycastTriggerInteraction: 1
 --- !u!1 &1136401400044630163
 GameObject:
   m_ObjectHideFlags: 0
@@ -1486,7 +1506,7 @@ PrefabInstance:
       objectReference: {fileID: -8112271967846438026, guid: 40d7a0e507da8864484d83405f2e38c5, type: 3}
     - target: {fileID: 919132149155446097, guid: 40d7a0e507da8864484d83405f2e38c5, type: 3}
       propertyPath: m_Name
-      value: Verre piano
+      value: Glass
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 40d7a0e507da8864484d83405f2e38c5, type: 3}
       propertyPath: m_TagString
